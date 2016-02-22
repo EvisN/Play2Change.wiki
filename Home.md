@@ -1,4 +1,2 @@
 # Welcome to the Play2Change wiki!
-## Sprint Reviews:
-[Sprint I Arbeitsverteilung](https://github.com/EvisN/Play2Change/wiki/Sprint-I-Arbeitsverteilung)  
-[Sprint II Arbeitsverteilung](https://github.com/EvisN/Play2Change/wiki/Sprint-II-Arbeitsverteilung)
+Project managment to be found here: https://trello.com/b/gZFq0oqA/play2change
